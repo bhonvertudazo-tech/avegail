@@ -1,0 +1,68 @@
+/* Center page */
+*{box-sizing:border-box}
+html,body{height:100%}
+body{
+	margin:0;
+	font-family:Segoe UI, Roboto, system-ui, Arial, sans-serif;
+	display:flex;
+	align-items:center;
+	justify-content:center;
+	background:linear-gradient(180deg,#d460b9,#e6f0ff);
+	color:#102a43;
+}
+.container{
+	text-align:center;
+	padding:32px;
+	border-radius:12px;
+}
+h1{font-size:2.2rem;margin:0 0 18px}
+.buttons{position:relative;display:block;margin:0 auto 18px;width:320px;height:60px}
+.btn{
+	padding:10px 18px;
+	border:0;
+	border-radius:8px;
+	background:#0b69ff;
+	color:#fff;
+	font-size:1rem;
+	cursor:pointer;
+	box-shadow:0 6px 14px rgba(11,105,255,0.18);
+	transition:transform .18s ease,opacity .12s ease,background .12s ease,left .25s ease,top .25s ease;
+	position:absolute;
+	top:50%;
+	transform:translateY(-50%);
+}
+.btn:active{transform:translateY(1px)}
+.btn#no{background:#ff3b30;box-shadow:0 6px 14px rgba(255,59,48,0.18)}
+
+.message{
+	min-height:2.2rem;
+	font-size:1.1rem;
+	font-weight:600;
+	color:#073b4c;
+	overflow:visible;
+	position:relative;
+}
+
+/* No: fly up and fade out */
+@keyframes flyUp{
+	0%{transform:translateY(0);opacity:1}
+	60%{transform:translateY(-40vh);opacity:1}
+	100%{transform:translateY(-120vh);opacity:0}
+}
+.fly-up{
+	display:inline-block;
+	animation:flyUp 1.6s cubic-bezier(.22,.9,.36,1) forwards;
+}
+
+/* Yes: pop then settle */
+@keyframes popIn{
+	0%{transform:scale(.85);opacity:0}
+	60%{transform:scale(1.06);opacity:1}
+	100%{transform:scale(1);opacity:1}
+}
+.pop{
+	display:inline-block;
+	color:#065f46;
+	animation:popIn .36s ease both;
+}
+
